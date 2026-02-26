@@ -1,0 +1,66 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Inter", sans-serif;
+}
+
+.back{
+    height: 100vh;
+
+    background: 
+    linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
+    url("img/mago-bg.png");
+
+    background-size: cover;
+    background-position: left center;
+    background-repeat: no-repeat;
+
+    display: flex;
+   flex-direction: column;
+    justify-content: flex-start;
+    padding-top: 8%;
+    align-items: flex-end;
+    padding-left: 8%; 
+}
+
+.content{
+    position: relative;
+    z-index: 1;
+    align-self: flex-end;
+    margin-right: 8%;
+}
+
+h1{
+    font-size: 320%;
+    color: rgb(255, 254, 254);
+    font-family: "MedievalSharp", cursive;
+    text-align: center;
+
+}
+
+p{
+    color: rgb(255, 255, 255);
+    margin: 15px;
+    text-align: center;
+}
+textarea{
+    resize: none;
+    width: 100%;
+    padding: 15px;
+    border: 1px solid rgb(4, 255, 17) ;
+    border-radius: 10px;
+    background-color:rgba(0, 0, 0, 0.5);;
+    color: black;
+    
+}
+
+button{
+    width: 100%;
+    background-color: rgb(86, 25, 255);
+    color: rgb(255, 255, 255);
+    border: none;
+    border-radius: 10px;
+    padding: 10px;
+    cursor: pointer;
+}
